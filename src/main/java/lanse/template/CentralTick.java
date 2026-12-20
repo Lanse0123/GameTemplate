@@ -24,6 +24,7 @@ public class CentralTick {
     public static boolean isFrozen = false;
     public static boolean shouldStep = false;
     public static final int MAX_TICK = 2147420696;
+    public static final int DEFAULT_TICK_RATE = 60;
 
     public static void centralTick() {
         // This runs 10 times per second by default.

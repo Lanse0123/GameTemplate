@@ -12,7 +12,7 @@ public class OtherClass {
     private static final BufferedImage texture = TextureKey.getTexture("imaTexture.png");
 
     public static void drawImageRotatingAroundTheCenterOfTheScreenUsingAFunction(Graphics2D g2d, int centerX, int centerY) {
-        double angle = CentralTick.tickCount * 0.02;
+        double angle = CentralTick.tickCount * 0.01;
 
         AffineTransform oldTransform = g2d.getTransform();
 

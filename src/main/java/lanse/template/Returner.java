@@ -15,7 +15,7 @@ public class Returner {
 
     public static void clearGameData() {
         CentralTick.isGameActive = false;
-        CentralTick.changeTickRateTo(10);
+        CentralTick.changeTickRateTo(CentralTick.DEFAULT_TICK_RATE);
         CentralTick.tickCount = 0;
     }
 
