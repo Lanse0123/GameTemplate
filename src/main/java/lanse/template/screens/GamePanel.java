@@ -33,7 +33,7 @@ public class GamePanel extends JPanel implements MouseWheelListener, MouseListen
 
         int width = getWidth();
         int height = getHeight();
-        int centerX = width / 2 + 2500;
+        int centerX = width / 2;
         int centerY = height / 2;
 
 
@@ -43,6 +43,8 @@ public class GamePanel extends JPanel implements MouseWheelListener, MouseListen
         g2d.setColor(Color.DARK_GRAY);
         g2d.fillRect(0, 0, getWidth(), getHeight());
 
+        g2d.setColor(Color.WHITE);
+        g2d.drawString("Click ESCAPE for Pause menu", centerX - 150, centerY);
 
         pauseMenu.drawPauseMenu(g2d, width, height);
 
