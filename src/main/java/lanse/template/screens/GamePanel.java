@@ -1,8 +1,14 @@
 package lanse.template.screens;
 
+import lanse.template.CentralTick;
+import lanse.template.tools.FPSCounter;
+import lanse.template.tools.TextureKey;
+
 import javax.swing.*;
 import java.awt.*;
 import java.awt.event.*;
+import java.awt.geom.AffineTransform;
+import java.awt.image.BufferedImage;
 
 public class GamePanel extends JPanel implements MouseWheelListener, MouseListener, MouseMotionListener, KeyListener {
 
@@ -45,10 +51,16 @@ public class GamePanel extends JPanel implements MouseWheelListener, MouseListen
 
         g2d.setColor(Color.WHITE);
         g2d.drawString("Click ESCAPE for Pause menu", centerX - 150, centerY);
+        g2d.drawString("FPS: " + FPSCounter.getFPS(), 20, 50);
+        g2d.drawString("TPS: " + FPSCounter.getTPS(), 20, 100);
+
+        OtherClass.drawImageRotatingAroundTheCenterOfTheScreenUsingAFunction(g2d, centerX, centerY);
 
         pauseMenu.drawPauseMenu(g2d, width, height);
 
         g2d.dispose();
+
+        FPSCounter.frameRendered();
     }
 
     // If left mouse button pressed, check if a piece is clicked.
