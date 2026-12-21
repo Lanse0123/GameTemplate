@@ -17,6 +17,8 @@ public class Returner {
         CentralTick.isGameActive = false;
         CentralTick.changeTickRateTo(CentralTick.DEFAULT_TICK_RATE);
         CentralTick.tickCount = 0;
+
+        //FIXME: other game logic can be reset here!
     }
 
     public static void returnToMainMenu() {

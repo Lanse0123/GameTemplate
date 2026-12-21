@@ -39,7 +39,7 @@ public class PauseMenu extends JComponent {
         add(settingsMenu);
         settingsMenu.setVisible(false);
 
-        //Add more buttons here!
+        //FIXME: Add more buttons here!
         buttons.add(new MenuButton("Back", this::handleEscape));
         buttons.add(new MenuButton("Settings", this::handleSettings));
         buttons.add(new MenuButton("Close", Returner::returnToMainMenu));

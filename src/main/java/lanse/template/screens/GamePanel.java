@@ -43,7 +43,7 @@ public class GamePanel extends JPanel implements MouseWheelListener, MouseListen
         int centerY = height / 2;
 
 
-        //Stuff can be drawn here!
+        //FIXME: Stuff can be drawn here!
 
         //For example, I am drawing a DARK GRAY background like this:
         g2d.setColor(Color.DARK_GRAY);

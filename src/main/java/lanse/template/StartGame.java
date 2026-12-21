@@ -15,7 +15,7 @@ public class StartGame {
     public static void startGame(JFrame frame) {
         SwingUtilities.invokeLater(() -> {
             try {
-                //Other startup logic can go here!
+                //FIXME: Other startup logic can go here!
 
                 Main.gamePanel = new GamePanel();
 

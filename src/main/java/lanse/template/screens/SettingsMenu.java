@@ -33,7 +33,7 @@ public class SettingsMenu extends JComponent {
 
         options.add(new ToggleOption("Outline Text", Settings::outlineText, Settings::setOutlineText));
         sliders.add(new SliderOption("Volume", Settings::getVolume, Settings::setVolume));
-        //Add more options here!
+        //FIXME: Add more options here!
 
 
         addMouseListener(new MouseAdapter() {

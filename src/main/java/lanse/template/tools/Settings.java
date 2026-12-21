@@ -67,7 +67,7 @@ public class Settings {
             settingsJson.put("drawFPS", drawFPS);
             settingsJson.put("fullscreen", fullscreen);
             settingsJson.put("outlineText", outlineText);
-            // Other settings can go here!
+            //FIXME: Other settings can go here!
 
             try (FileWriter file = new FileWriter(SETTINGS_PATH.toFile())) {
                 file.write(settingsJson.toString(4));

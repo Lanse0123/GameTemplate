@@ -14,7 +14,7 @@ import java.nio.file.StandardCopyOption;
  * The Main storage class. Many other classes make use of the directories from this class for ease of access. **/
 public class Storage {
 
-    //TODO - replace Template / YourGame with your name and the Project name
+    //FIXME: replace Template / YourGame with your name and the Project name
     public static final ProjectDirectories projectDirectories = ProjectDirectories.from("dev", "Template", "YourGame");
 
     public static final String dataDir = projectDirectories.dataDir;

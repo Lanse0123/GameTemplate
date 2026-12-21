@@ -49,7 +49,7 @@ public class CentralTick {
 
             FPSCounter.ticked();
 
-            // Other tick logic can go here!
+            //FIXME: Other tick logic can go here!
 
         } catch (Exception e){
             Logger.getGlobal().log(Level.SEVERE, "Unknown error in Central Tick", e);
