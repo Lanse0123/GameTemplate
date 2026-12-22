@@ -46,6 +46,13 @@ public class PauseMenu extends JComponent {
     }
 
     public void handleEscape() {
+        if (isOpen && showingSettingsButtons){
+            showingSettingsButtons = false;
+            showingPauseButtons = true;
+            repaint();
+            return;
+        }
+
         isOpen = !isOpen;
         repaint();
     }
